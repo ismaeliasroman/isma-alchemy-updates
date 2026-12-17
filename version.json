@@ -1,6 +1,9 @@
 {
-  "versionCode": 1,
-  "apkUrl": "",
+  "app": {
+    "versionCode": 1,
+    "versionName": "1.0",
+    "url": ""
+  },
   "packs": [
     { "nombre": "tarot", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/tarot.zip" },
     { "nombre": "oraculo", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculo.zip" },
