@@ -2,7 +2,7 @@
   "app": {
     "versionCode": 2,
     "versionName": "1.1",
-    "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.1/app-releasev-1_1.apk"
+    "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.1/app-release-1_1.apk"
   },
   "packs": [
     { "nombre": "tarot", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/tarot.zip" },
