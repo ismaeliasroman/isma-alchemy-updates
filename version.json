@@ -2,7 +2,7 @@
   "app": {
     "versionCode": 3,
     "versionName": "1.2",
-    "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.1/app-release-1_1.apk"
+    "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.2/app-release-1_2.apk"
   },
   "packs": [
     { "nombre": "tarot", "version": 2, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/tarot.zip" },
@@ -10,7 +10,7 @@
     { "nombre": "oraculoalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculoalchemy.zip" },
     { "nombre": "musicalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/musicalchemy.zip" },
     { "nombre": "music", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/music.zip" },
-    {"nombre": "piedras", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/piedras.zip"},
-     {"nombre": "chakras", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/chakras.zip"}
+    { "nombre": "piedras", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/piedras.zip" },
+    { "nombre": "chakras", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/chakras.zip" }
   ]
 }
