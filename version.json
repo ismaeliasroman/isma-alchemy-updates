@@ -6,7 +6,7 @@
   },
   "packs": [
     { "nombre": "tarot", "version": 2, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/tarot.zip" },
-    { "nombre": "oraculo", "version": 2, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculo.zip" },
+    { "nombre": "oraculo", "version": 3, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculo.zip" },
     { "nombre": "oraculoalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculoalchemy.zip" },
     { "nombre": "musicalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/musicalchemy.zip" },
     { "nombre": "music", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/music.zip" },
