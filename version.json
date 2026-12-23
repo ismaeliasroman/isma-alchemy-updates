@@ -5,12 +5,16 @@
     "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.2/app-release-1_2.apk"
   },
   "packs": [
-    { "nombre": "tarot", "version": 2, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/tarot.zip" },
-    { "nombre": "oraculo", "version": 3, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculo.zip" },
-    { "nombre": "oraculoalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculoalchemy.zip" },
+    { "nombre": "audiosalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/audiosalchemy.zip" },
+    { "nombre": "audiosastrologico", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/audiosastrologico.zip" },
+    { "nombre": "audiospiedras", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/audiospiedras.zip" },
+    { "nombre": "audiostarot", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/audiostarot.zip },
+    { "nombre": "tarot", "version": 3, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/tarot.zip" },
+    { "nombre": "oraculoastrologico", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculoastrologico.zip" },
+    { "nombre": "oraculoalchemy", "version": 2, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/oraculoalchemy.zip" },
     { "nombre": "musicalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/musicalchemy.zip" },
     { "nombre": "music", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/music.zip" },
-    { "nombre": "piedras", "version": 2, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/piedras.zip" },
+    { "nombre": "piedras", "version": 3, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/piedras.zip" },
     { "nombre": "chakras", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/chakras.zip" }
   ]
 }
