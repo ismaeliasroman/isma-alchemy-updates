@@ -1,8 +1,8 @@
 {
   "app": {
-    "versionCode": 4,
-    "versionName": "1.3",
-    "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.3/app-release1_3.apk"
+    "versionCode": 5,
+    "versionName": "1.4",
+    "url": "https://github.com/ismaeliasroman/isma-alchemy-updates/releases/download/v1.4/app-release-1_4.apk"
   },
   "packs": [
     { "nombre": "audiosalchemy", "version": 1, "url": "https://pub-ea8fca77cce64f9b8bdb6b548c76116e.r2.dev/audiosalchemy.zip" },
